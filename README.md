@@ -1,6 +1,5 @@
 # Infinite-UI
-
-UI components for HaxeFlixel.
+User interface based on HaxeFlixel from scratch
 
 ## Installation
     haxelib git infinite-ui https://github.com/Manux123/Infinite-UI
