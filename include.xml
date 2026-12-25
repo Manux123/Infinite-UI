@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<set name="INFINITE_UI_ASSETS" value="assets/infinite-ui" unless="INFINITE_UI_ASSETS" />
+
+	<haxedef name="INFINITE_UI_ASSETS" value="${INFINITE_UI_ASSETS}" />
+
+	<assets path="assets" rename="${INFINITE_UI_ASSETS}" />
+</project>

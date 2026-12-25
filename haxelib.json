@@ -1,0 +1,9 @@
+{
+	"name": "infinite-ui",
+	"description": "User interface based on HaxeFlixel from scratch",
+	"version": "0.1.0",
+	"releasenote": "First version",
+	"classPath": "",
+	"contributors": [],
+	"dependencies": { "flixel": "" }
+}
