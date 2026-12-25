@@ -15,3 +15,7 @@ define it **before** the library line:
 ## Configuration (optional, before creating the UI)
     ui.Utils.font = 'assets/fonts/MyFont.otf'; 
     ui.Utils.antialiasing = false;
+
+## Credits:
+- Yuning (Art and Concepts)
+- Jloor (Assistant Coder)
